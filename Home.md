@@ -1,1 +1,1 @@
-![]([[https://github.com/asheshmandal2003/CareData/blob/main/img/homepage.png|alt=octocat]])
+![]([[https://github.com/asheshmandal2003/CareData/blob/main/image/homepage.png|alt=homepage]])
